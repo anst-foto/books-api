@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Инструменты разработки и тесты
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Переменные окружения и секреты
+.env
+
+# Файлы IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
